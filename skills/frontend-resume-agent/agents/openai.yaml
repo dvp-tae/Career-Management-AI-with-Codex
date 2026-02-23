@@ -1,0 +1,5 @@
+version: 1
+metadata:
+  display_name: Frontend Resume Agent
+  short_description: Generate a frontend resume and suggest missing high-impact content.
+  default_prompt: Generate a frontend developer resume from my source files and provide missing-content suggestions.
